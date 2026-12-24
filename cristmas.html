@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Christmas Surprise for You ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="cristmas.css">
+</head>
+<body>
+  <!-- Pure HTML + CSS Interactive State Controls (Zero JavaScript) -->
+  <input type="checkbox" id="unwrap" class="state-toggle" aria-label="Unwrap Christmas Surprise">
+  <input type="checkbox" id="lights-off" class="state-toggle" aria-label="Toggle Tree Lights">
+  <input type="checkbox" id="magic-snow" class="state-toggle" aria-label="Toggle Aurora and Stardust Magic">
+  <input type="checkbox" id="card-open" class="state-toggle" aria-label="Open Christmas Card">
+
+  <main class="winter-stage">
+    <!-- Atmospheric Night Sky, Aurora, Moon, Mountains & Snow -->
+    <div class="sky-backdrop" aria-hidden="true">
+      <div class="aurora aurora-1"></div>
+      <div class="aurora aurora-2"></div>
+      <div class="aurora aurora-3"></div>
+
+      <!-- Crescent/Full Winter Moon with Atmospheric Halo -->
+      <div class="moon-wrap">
+        <div class="moon-halo"></div>
+        <div class="moon-disc">
+          <span class="crater c1"></span>
+          <span class="crater c2"></span>
+          <span class="crater c3"></span>
+        </div>
+      </div>
+
+      <!-- Twinkling Starfield -->
+      <div class="stars">
+        <span class="star s1"></span><span class="star s2"></span><span class="star s3"></span>
+        <span class="star s4"></span><span class="star s5"></span><span class="star s6"></span>
+        <span class="star s7"></span><span class="star s8"></span><span class="star s9"></span>
+        <span class="star s10"></span><span class="star s11"></span><span class="star s12"></span>
+        <span class="star s13"></span><span class="star s14"></span><span class="star s15"></span>
+        <span class="star s16"></span><span class="star s17"></span><span class="star s18"></span>
+        <span class="star s19"></span><span class="star s20"></span><span class="star s21"></span>
+        <span class="star s22"></span><span class="star s23"></span><span class="star s24"></span>
+      </div>
+
+      <!-- Distant Snowy Mountain Silhouettes & Misty Forest -->
+      <div class="mountains-far"></div>
+      <div class="mountains-near"></div>
+      <div class="horizon-mist"></div>
+    </div>
+
+    <!-- Multi-depth Animated Snowfall -->
+    <div class="snowfall" aria-hidden="true">
+      <div class="snow-layer snow-far"></div>
+      <div class="snow-layer snow-mid"></div>
+      <div class="snow-layer snow-near"></div>
+      <!-- Golden Magic Stardust (boosted by Magic toggle & unwrap) -->
+      <div class="stardust-field">
+        <span class="sparkle sp1"></span><span class="sparkle sp2"></span>
+        <span class="sparkle sp3"></span><span class="sparkle sp4"></span>
+        <span class="sparkle sp5"></span><span class="sparkle sp6"></span>
+        <span class="sparkle sp7"></span><span class="sparkle sp8"></span>
+        <span class="sparkle sp9"></span><span class="sparkle sp10"></span>
+        <span class="sparkle sp11"></span><span class="sparkle sp12"></span>
+      </div>
+    </div>
+
+    <!-- Snowy Foreground Landscape -->
+    <div class="snow-ground" aria-hidden="true">
+      <div class="snow-dune dune-back"></div>
+      <div class="snow-dune dune-mid"></div>
+      <div class="snow-dune dune-front"></div>
+      <div class="ground-warm-glow"></div>
+    </div>
+
+    <!-- ACT 1: The Wrapped Surprise Gift Box -->
+    <section class="intro-gift-stage" aria-label="Wrapped Christmas Gift">
+      <header class="intro-header">
+        <p class="eyebrow">December 25 • A Special Delivery</p>
+        <h1 class="intro-title">Something Magical Awaits</h1>
+        <p class="intro-subtitle">Someone wanted to send you a little winter wonder tonight.</p>
+      </header>
+
+      <label for="unwrap" class="gift-box-trigger" title="Click to unwrap your surprise!">
+        <div class="gift-aura"></div>
+        <div class="gift-burst-ring"></div>
+        <div class="gift-box-3d">
+          <!-- Lid with Silk Bow -->
+          <div class="gift-lid">
+            <div class="bow-center">
+              <span class="bow-loop bow-left"></span>
+              <span class="bow-loop bow-right"></span>
+              <span class="bow-tail tail-left"></span>
+              <span class="bow-tail tail-right"></span>
+              <span class="bow-knot"></span>
+            </div>
+            <div class="lid-top"></div>
+            <div class="lid-ribbon-h"></div>
+            <div class="lid-ribbon-v"></div>
+          </div>
+          <!-- Box Body -->
+          <div class="gift-body">
+            <div class="body-ribbon-v"></div>
+            <div class="body-ribbon-h"></div>
+            <div class="gift-tag">
+              <span class="tag-hole"></span>
+              <span class="tag-text">For You ✦</span>
+            </div>
+          </div>
+          <div class="gift-ground-shadow"></div>
+        </div>
+        <span class="unwrap-cta">
+          <span class="cta-shimmer"></span>
+          ✨ Tap to Unwrap Your Gift
+        </span>
+      </label>
+    </section>
+
+    <!-- ACT 2: Revealed Realistic Christmas Tree & Santa Scene -->
+    <section class="scene-reveal" aria-label="Christmas Tree and Santa Claus">
+      <header class="reveal-banner">
+        <h2 class="merry-heading">Merry Christmas</h2>
+        <p class="merry-sub">Warm lights, snowy pine, and a special wish from Santa</p>
+      </header>
+
+      <div class="hero-illustration-wrap">
+        <svg class="christmas-scene-svg" viewBox="0 0 1000 760" role="img" aria-label="A hyper-detailed snow-dusted Christmas tree lit with warm golden lights and ornaments beside a joyful realistic Santa Claus holding a glowing brass lantern">
+          <defs>
+            <!-- Glow & Lighting Filters -->
+            <filter id="soft-glow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="4.5" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+            <filter id="lantern-halo" x="-80%" y="-80%" width="260%" height="260%">
+              <feGaussianBlur stdDeviation="16"/>
+            </filter>
+            <filter id="shadow-blur" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="7"/>
+            </filter>
+
+            <!-- Pine & Tree Gradients -->
+            <linearGradient id="bark-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#170b04"/>
+              <stop offset="28%" stop-color="#3a2011"/>
+              <stop offset="56%" stop-color="#522f1a"/>
+              <stop offset="82%" stop-color="#2e180c"/>
+              <stop offset="100%" stop-color="#120803"/>
+            </linearGradient>
+
+            <linearGradient id="pine-core-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#05180b"/>
+              <stop offset="60%" stop-color="#031007"/>
+              <stop offset="100%" stop-color="#020a04"/>
+            </linearGradient>
+
+            <linearGradient id="pine-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#0d351b"/>
+              <stop offset="55%" stop-color="#072110"/>
+              <stop offset="100%" stop-color="#031208"/>
+            </linearGradient>
+
+            <linearGradient id="pine-mid" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#266e3c"/>
+              <stop offset="50%" stop-color="#144b26"/>
+              <stop offset="100%" stop-color="#092913"/>
+            </linearGradient>
+
+            <linearGradient id="pine-tip" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#439657"/>
+              <stop offset="45%" stop-color="#226837"/>
+              <stop offset="100%" stop-color="#0d381b"/>
+            </linearGradient>
+
+            <linearGradient id="pine-warm-kissed" x1="0%" y1="0%" x2="100%" y2="60%">
+              <stop offset="0%" stop-color="#1e6131"/>
+              <stop offset="60%" stop-color="#357d3e"/>
+              <stop offset="100%" stop-color="#699b44"/>
+            </linearGradient>
+
+            <linearGradient id="snow-cap" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="48%" stop-color="#eff6ff"/>
+              <stop offset="82%" stop-color="#c3d9f0"/>
+              <stop offset="100%" stop-color="#8cb0d6"/>
+            </linearGradient>
+
+            <linearGradient id="tree-skirt" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#45050a"/>
+              <stop offset="35%" stop-color="#9b111e"/>
+              <stop offset="68%" stop-color="#c41e28"/>
+              <stop offset="100%" stop-color="#4f060c"/>
+            </linearGradient>
+
+            <!-- Metallic Gold & Ornaments -->
+            <linearGradient id="gold-metal" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fff9d6"/>
+              <stop offset="28%" stop-color="#f6cf5d"/>
+              <stop offset="56%" stop-color="#ad7912"/>
+              <stop offset="82%" stop-color="#ffe894"/>
+              <stop offset="100%" stop-color="#7c5207"/>
+            </linearGradient>
+
+            <linearGradient id="star-light-facet" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="38%" stop-color="#fef08a"/>
+              <stop offset="100%" stop-color="#eab308"/>
+            </linearGradient>
+
+            <linearGradient id="star-dark-facet" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ca8a04"/>
+              <stop offset="65%" stop-color="#92400e"/>
+              <stop offset="100%" stop-color="#713f12"/>
+            </linearGradient>
+
+            <radialGradient id="bauble-ruby" cx="32%" cy="28%" r="72%">
+              <stop offset="0%" stop-color="#fff1f2"/>
+              <stop offset="14%" stop-color="#fda4af"/>
+              <stop offset="44%" stop-color="#dc2626"/>
+              <stop offset="82%" stop-color="#7f1d1d"/>
+              <stop offset="100%" stop-color="#450a0a"/>
+            </radialGradient>
+
+            <radialGradient id="bauble-gold" cx="32%" cy="28%" r="72%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="15%" stop-color="#fef08a"/>
+              <stop offset="48%" stop-color="#eab308"/>
+              <stop offset="84%" stop-color="#a16207"/>
+              <stop offset="100%" stop-color="#713f12"/>
+            </radialGradient>
+
+            <radialGradient id="bauble-sapphire" cx="32%" cy="28%" r="72%">
+              <stop offset="0%" stop-color="#eff6ff"/>
+              <stop offset="14%" stop-color="#93c5fd"/>
+              <stop offset="46%" stop-color="#2563eb"/>
+              <stop offset="82%" stop-color="#1e3a8a"/>
+              <stop offset="100%" stop-color="#0f172a"/>
+            </radialGradient>
+
+            <radialGradient id="bauble-emerald" cx="32%" cy="28%" r="72%">
+              <stop offset="0%" stop-color="#ecfdf5"/>
+              <stop offset="14%" stop-color="#6ee7b7"/>
+              <stop offset="48%" stop-color="#059669"/>
+              <stop offset="84%" stop-color="#065f46"/>
+              <stop offset="100%" stop-color="#022c22"/>
+            </radialGradient>
+
+            <radialGradient id="bauble-pearl" cx="32%" cy="28%" r="72%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="30%" stop-color="#f8fafc"/>
+              <stop offset="72%" stop-color="#cbd5e1"/>
+              <stop offset="100%" stop-color="#64748b"/>
+            </radialGradient>
+
+            <radialGradient id="bulb-warm-glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fffef0" stop-opacity="1"/>
+              <stop offset="28%" stop-color="#fde047" stop-opacity="0.75"/>
+              <stop offset="65%" stop-color="#f59e0b" stop-opacity="0.24"/>
+              <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+            </radialGradient>
+
+            <radialGradient id="bulb-ruby-glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fff1f2" stop-opacity="1"/>
+              <stop offset="30%" stop-color="#fb7185" stop-opacity="0.7"/>
+              <stop offset="68%" stop-color="#e11d48" stop-opacity="0.2"/>
+              <stop offset="100%" stop-color="#e11d48" stop-opacity="0"/>
+            </radialGradient>
+
+            <radialGradient id="lantern-pool" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fffef2" stop-opacity="0.96"/>
+              <stop offset="24%" stop-color="#fde047" stop-opacity="0.58"/>
+              <stop offset="56%" stop-color="#f59e0b" stop-opacity="0.22"/>
+              <stop offset="100%" stop-color="#ea580c" stop-opacity="0"/>
+            </radialGradient>
+
+            <radialGradient id="star-aura" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#fffbeb" stop-opacity="0.95"/>
+              <stop offset="32%" stop-color="#fde047" stop-opacity="0.5"/>
+              <stop offset="68%" stop-color="#f59e0b" stop-opacity="0.16"/>
+              <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+            </radialGradient>
+
+            <!-- Santa Claus Realistic Shading Gradients -->
+            <radialGradient id="santa-skin" cx="42%" cy="38%" r="65%">
+              <stop offset="0%" stop-color="#ffe7d1"/>
+              <stop offset="48%" stop-color="#f5bd99"/>
+              <stop offset="82%" stop-color="#d48966"/>
+              <stop offset="100%" stop-color="#ad6142"/>
+            </radialGradient>
+
+            <radialGradient id="santa-nose" cx="38%" cy="32%" r="68%">
+              <stop offset="0%" stop-color="#ffd9c4"/>
+              <stop offset="45%" stop-color="#ed8d73"/>
+              <stop offset="84%" stop-color="#c44d3e"/>
+              <stop offset="100%" stop-color="#922d22"/>
+            </radialGradient>
+
+            <radialGradient id="santa-blush" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#e11d48" stop-opacity="0.34"/>
+              <stop offset="65%" stop-color="#f43f5e" stop-opacity="0.12"/>
+              <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+            </radialGradient>
+
+            <linearGradient id="santa-velvet" x1="0%" y1="15%" x2="100%" y2="85%">
+              <stop offset="0%" stop-color="#e0313a"/>
+              <stop offset="28%" stop-color="#be1922"/>
+              <stop offset="68%" stop-color="#860e15"/>
+              <stop offset="100%" stop-color="#48050a"/>
+            </linearGradient>
+
+            <linearGradient id="santa-velvet-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#9d141c"/>
+              <stop offset="55%" stop-color="#690a10"/>
+              <stop offset="100%" stop-color="#380306"/>
+            </linearGradient>
+
+            <linearGradient id="santa-fur" x1="0%" y1="0%" x2="15%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="54%" stop-color="#f1f5f9"/>
+              <stop offset="86%" stop-color="#cbd5e1"/>
+              <stop offset="100%" stop-color="#94a3b8"/>
+            </linearGradient>
+
+            <linearGradient id="santa-beard-light" x1="10%" y1="0%" x2="90%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="48%" stop-color="#f8fafc"/>
+              <stop offset="82%" stop-color="#d8e2ee"/>
+              <stop offset="100%" stop-color="#aebfd4"/>
+            </linearGradient>
+
+            <linearGradient id="santa-beard-shadow" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#e2e8f0"/>
+              <stop offset="55%" stop-color="#b4c4d8"/>
+              <stop offset="100%" stop-color="#7c8ea6"/>
+            </linearGradient>
+
+            <linearGradient id="santa-leather" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#475569"/>
+              <stop offset="22%" stop-color="#1e293b"/>
+              <stop offset="76%" stop-color="#090d16"/>
+              <stop offset="100%" stop-color="#020617"/>
+            </linearGradient>
+
+            <radialGradient id="santa-iris" cx="46%" cy="46%" r="52%">
+              <stop offset="0%" stop-color="#090d16"/>
+              <stop offset="36%" stop-color="#0f172a"/>
+              <stop offset="43%" stop-color="#2563eb"/>
+              <stop offset="74%" stop-color="#60a5fa"/>
+              <stop offset="100%" stop-color="#1e3a8a"/>
+            </radialGradient>
+
+            <radialGradient id="sack-grad" cx="32%" cy="28%" r="74%">
+              <stop offset="0%" stop-color="#a85532"/>
+              <stop offset="48%" stop-color="#7a3418"/>
+              <stop offset="84%" stop-color="#4d1d0b"/>
+              <stop offset="100%" stop-color="#2e0f04"/>
+            </radialGradient>
+
+            <!-- Reusable Realistic Pine Bough Sprigs (Hundreds of Individual Needles!) -->
+            <g id="pine-sprig-left">
+              <!-- Dark shadow back needles -->
+              <path d="M0,0 C-18,12 -46,24 -76,22 C-54,14 -36,6 -20,0 C-42,10 -68,14 -92,6 C-66,2 -44,-2 -24,-6 C-52,-4 -78,-6 -96,-18 C-66,-16 -42,-12 -18,-10 C-40,-18 -64,-26 -78,-38 C-52,-28 -28,-18 -4,-8 Z" fill="url(#pine-dark)"/>
+              <!-- Mid spruce needle fans -->
+              <path d="M2,-2 C-16,8 -42,18 -70,18 C-48,10 -32,3 -14,-2 C-38,6 -64,8 -88,0 C-62,-4 -40,-6 -20,-8 C-48,-8 -72,-12 -90,-24 C-60,-20 -36,-15 -14,-11 C-36,-20 -58,-28 -70,-40 C-44,-29 -22,-18 2,-6 Z" fill="url(#pine-mid)"/>
+              <!-- Individual spiky needle tufts for organic realism -->
+              <path d="M-8,2 L-38,16 L-16,4 L-54,20 L-24,4 L-72,18 L-34,1 L-86,8 L-40,-3 L-94,-4 L-44,-7 L-90,-18 L-40,-12 L-82,-28 L-34,-15 L-66,-36 L-22,-16 L-44,-34 L-8,-10 Z" fill="url(#pine-tip)" opacity="0.92"/>
+              <path d="M-12,-4 L-46,-10 M-18,1 L-58,8 M-24,-6 L-64,-22 M-10,5 L-42,18" stroke="#53ab68" stroke-width="1.2" stroke-linecap="round" opacity="0.55"/>
+            </g>
+
+            <g id="pine-sprig-right">
+              <path d="M0,0 C18,12 46,24 76,22 C54,14 36,6 20,0 C42,10 68,14 92,6 C66,2 44,-2 24,-6 C52,-4 78,-6 96,-18 C66,-16 42,-12 18,-10 C40,-18 64,-26 78,-38 C52,-28 28,-18 4,-8 Z" fill="url(#pine-dark)"/>
+              <path d="M-2,-2 C16,8 42,18 70,18 C48,10 32,3 14,-2 C38,6 64,8 88,0 C62,-4 40,-6 20,-8 C48,-8 72,-12 90,-24 C60,-20 36,-15 14,-11 C36,-20 58,-28 70,-40 C44,-29 22,-18 -2,-6 Z" fill="url(#pine-mid)"/>
+              <path d="M8,2 L38,16 L16,4 L54,20 L24,4 L72,18 L34,1 L86,8 L40,-3 L94,-4 L44,-7 L90,-18 L40,-12 L82,-28 L34,-15 L66,-36 L22,-16 L44,-34 L8,-10 Z" fill="url(#pine-tip)" opacity="0.92"/>
+              <path d="M12,-4 L46,-10 M18,1 L58,8 M24,-6 L64,-22 M10,5 L42,18" stroke="#62b56b" stroke-width="1.2" stroke-linecap="round" opacity="0.58"/>
+            </g>
+
+            <g id="pine-sprig-front">
+              <path d="M0,-8 C-14,8 -28,28 -44,44 C-28,28 -16,14 -8,2 C-16,22 -22,42 -22,58 C-14,38 -8,20 -2,6 C-2,28 2,48 10,60 C10,38 8,20 4,4 C14,22 24,38 38,48 C28,30 18,14 8,0 C22,12 38,24 52,26 C34,12 18,-2 4,-10 Z" fill="url(#pine-dark)"/>
+              <path d="M0,-10 C-12,6 -24,24 -38,38 C-24,24 -14,12 -6,0 C-12,20 -16,36 -16,52 C-10,34 -4,18 0,4 C2,24 6,42 12,52 C10,32 8,16 4,2 C14,18 24,32 34,42 C24,24 14,10 6,-2 C20,8 32,18 44,20 C28,8 14,-4 2,-12 Z" fill="url(#pine-mid)"/>
+              <path d="M-4,0 L-32,34 L-10,4 L-18,48 L-2,6 L6,50 L4,4 L28,38 L8,-2 L40,18 L4,-10 Z" fill="url(#pine-tip)" opacity="0.9"/>
+            </g>
+
+            <!-- Reusable Realistic Pinecone -->
+            <g id="pinecone">
+              <ellipse cx="0" cy="0" rx="8" ry="12" fill="#2d160a"/>
+              <path d="M-6,-7 Q0,-4 6,-7 Q3,-11 0,-12 Q-3,-11 -6,-7 Z" fill="#6b3b1e"/>
+              <path d="M-8,-2 Q0,2 8,-2 Q4,-7 0,-7 Q-4,-7 -8,-2 Z" fill="#7c4726"/>
+              <path d="M-8,3 Q0,7 8,3 Q4,-2 0,-2 Q-4,-2 -8,3 Z" fill="#8c532e"/>
+              <path d="M-6,8 Q0,11 6,8 Q3,4 0,4 Q-3,4 -6,8 Z" fill="#63361b"/>
+              <path d="M-5,-7 Q0,-5 5,-7 M-7,-2 Q0,0 7,-2 M-6,3 Q0,5 6,3" stroke="#d8e7f5" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.65"/>
+            </g>
+
+            <!-- Reusable Realistic 3D Glass Baubles -->
+            <g id="ornament-ruby">
+              <line x1="0" y1="-22" x2="0" y2="-14" stroke="#e2c06b" stroke-width="1.3"/>
+              <rect x="-3.8" y="-16" width="7.6" height="5" rx="1.5" fill="url(#gold-metal)"/>
+              <circle cx="0" cy="0" r="14" fill="url(#bauble-ruby)"/>
+              <ellipse cx="-4.5" cy="-5" rx="3.4" ry="2.2" transform="rotate(-28 -4.5 -5)" fill="#ffffff" opacity="0.72"/>
+              <path d="M-8,7 A11,11 0 0,0 8,6" stroke="#fbbf24" stroke-width="1.1" fill="none" opacity="0.35"/>
+            </g>
+
+            <g id="ornament-gold">
+              <line x1="0" y1="-21" x2="0" y2="-13" stroke="#e2c06b" stroke-width="1.3"/>
+              <rect x="-3.5" y="-15" width="7" height="4.8" rx="1.4" fill="url(#gold-metal)"/>
+              <circle cx="0" cy="0" r="13" fill="url(#bauble-gold)"/>
+              <ellipse cx="-4" cy="-4.5" rx="3.2" ry="2" transform="rotate(-28 -4 -4.5)" fill="#ffffff" opacity="0.82"/>
+            </g>
+
+            <g id="ornament-sapphire">
+              <line x1="0" y1="-20" x2="0" y2="-12" stroke="#e2c06b" stroke-width="1.2"/>
+              <rect x="-3.4" y="-14" width="6.8" height="4.5" rx="1.4" fill="url(#gold-metal)"/>
+              <circle cx="0" cy="0" r="12" fill="url(#bauble-sapphire)"/>
+              <ellipse cx="-3.8" cy="-4" rx="2.9" ry="1.8" transform="rotate(-28 -3.8 -4)" fill="#ffffff" opacity="0.76"/>
+            </g>
+
+            <g id="ornament-emerald">
+              <line x1="0" y1="-20" x2="0" y2="-12" stroke="#e2c06b" stroke-width="1.2"/>
+              <rect x="-3.4" y="-14" width="6.8" height="4.5" rx="1.4" fill="url(#gold-metal)"/>
+              <circle cx="0" cy="0" r="12" fill="url(#bauble-emerald)"/>
+              <ellipse cx="-3.8" cy="-4" rx="2.8" ry="1.8" transform="rotate(-28 -3.8 -4)" fill="#ffffff" opacity="0.74"/>
+            </g>
+
+            <g id="ornament-pearl">
+              <line x1="0" y1="-18" x2="0" y2="-10" stroke="#e2c06b" stroke-width="1.2"/>
+              <rect x="-3" y="-12" width="6" height="4" rx="1.2" fill="url(#gold-metal)"/>
+              <circle cx="0" cy="0" r="10.5" fill="url(#bauble-pearl)"/>
+              <ellipse cx="-3.2" cy="-3.5" rx="2.5" ry="1.6" transform="rotate(-28 -3.2 -3.5)" fill="#ffffff" opacity="0.9"/>
+            </g>
+
+            <!-- Fairy Light Bulbs -->
+            <g id="bulb-warm">
+              <circle cx="0" cy="0" r="18" fill="url(#bulb-warm-glow)" class="bulb-halo"/>
+              <circle cx="0" cy="0" r="3.4" fill="#fffbeb" class="bulb-core"/>
+            </g>
+            <g id="bulb-ruby">
+              <circle cx="0" cy="0" r="16" fill="url(#bulb-ruby-glow)" class="bulb-halo"/>
+              <circle cx="0" cy="0" r="3.1" fill="#fff1f2" class="bulb-core"/>
+            </g>
+          </defs>
+
+          <!-- ========================================================= -->
+          <!-- GROUND CONTACT SHADOWS & AMBIENT WARM FLOOR REFLECTION    -->
+          <!-- ========================================================= -->
+          <g class="ground-shadows">
+            <ellipse cx="335" cy="680" rx="255" ry="34" fill="#0d1e38" opacity="0.58" filter="url(#shadow-blur)"/>
+            <ellipse cx="775" cy="688" rx="135" ry="22" fill="#0c1b33" opacity="0.54" filter="url(#shadow-blur)"/>
+            <!-- Warm Lantern & Tree Light Pool on Snow -->
+            <ellipse cx="615" cy="672" rx="165" ry="36" fill="url(#lantern-pool)" opacity="0.44" class="snow-lantern-reflection"/>
+            <ellipse cx="335" cy="675" rx="215" ry="42" fill="url(#bulb-warm-glow)" opacity="0.34" class="tree-floor-glow"/>
+          </g>
+
+          <!-- ========================================================= -->
+          <!-- CHRISTMAS TREE (Realistic Layered Pine & Snow & Glass)    -->
+          <!-- ========================================================= -->
+          <g class="christmas-tree-group" transform="translate(-35, 0)">
+            <!-- Velvet Tree Skirt & Textured Bark Trunk -->
+            <ellipse cx="370" cy="674" rx="145" ry="26" fill="url(#tree-skirt)"/>
+            <path d="M225,674 Q370,702 515,674 Q508,684 370,707 Q232,684 225,674 Z" fill="url(#gold-metal)" opacity="0.9"/>
+            <path d="M270,664 Q370,688 470,664" stroke="#610910" stroke-width="4" fill="none" opacity="0.55"/>
+
+            <!-- Trunk with Bark Ridges -->
+            <path d="M342,575 L398,575 L408,672 Q370,682 332,672 Z" fill="url(#bark-grad)"/>
+            <path d="M356,580 Q352,625 348,668 M372,580 Q374,625 371,672 M386,582 Q390,625 393,667" stroke="#180b04" stroke-width="2.4" fill="none" opacity="0.65"/>
+            <path d="M363,588 Q365,625 362,664" stroke="#6d4024" stroke-width="1.4" fill="none" opacity="0.45"/>
+
+            <!-- Deep Shadowy Interior Core (prevents empty gaps between pine sprigs) -->
+            <path d="M370,115
+                     C395,180 422,235 456,285
+                     C494,340 532,400 572,462
+                     C604,515 622,568 628,605
+                     C520,622 220,622 112,605
+                     C118,568 136,515 168,462
+                     C208,400 246,340 284,285
+                     C318,235 345,180 370,115 Z"
+                  fill="url(#pine-core-grad)"/>
+
+            <!-- TIER 7 (Bottom Base Tier, y ~ 555-625, x ~ 115-625) -->
+            <g class="tree-tier tier-7">
+              <use href="#pine-sprig-left" transform="translate(215, 578) scale(1.42) rotate(-14)"/>
+              <use href="#pine-sprig-left" transform="translate(275, 588) scale(1.36) rotate(-22)"/>
+              <use href="#pine-sprig-front" transform="translate(330, 582) scale(1.42) rotate(4)"/>
+              <use href="#pine-sprig-front" transform="translate(395, 582) scale(1.44) rotate(-5)"/>
+              <use href="#pine-sprig-right" transform="translate(465, 588) scale(1.36) rotate(20)"/>
+              <use href="#pine-sprig-right" transform="translate(525, 578) scale(1.42) rotate(14)"/>
+              <use href="#pine-sprig-left" transform="translate(185, 595) scale(1.18) rotate(-8)"/>
+              <use href="#pine-sprig-right" transform="translate(555, 594) scale(1.22) rotate(8)"/>
+              <!-- Organic Draped Snow Tufts (multi-lobed, angled to boughs) -->
+              <path d="M122,570 C134,562 148,566 160,564 C172,562 184,569 194,576 C182,580 168,576 154,578 C140,580 128,577 122,570 Z" fill="url(#snow-cap)" opacity="0.88"/>
+              <path d="M238,590 C252,582 268,588 282,584 C296,581 310,588 322,595 C306,601 286,596 268,599 C254,601 242,596 238,590 Z" fill="url(#snow-cap)" opacity="0.84"/>
+              <path d="M432,593 C448,584 466,589 482,585 C496,582 510,588 522,594 C506,600 486,596 466,599 C450,601 438,598 432,593 Z" fill="url(#snow-cap)" opacity="0.84"/>
+              <path d="M546,574 C558,566 572,569 586,567 C598,565 608,572 616,578 C602,582 588,578 574,580 C560,582 550,579 546,574 Z" fill="url(#snow-cap)" opacity="0.88"/>
+            </g>
+
+            <!-- TIER 6 (y ~ 485-555, x ~ 145-595) -->
+            <g class="tree-tier tier-6">
+              <!-- Underside Tier Shadow -->
+              <path d="M155,545 Q370,578 585,545 Q555,568 370,588 Q185,568 155,545 Z" fill="#020b05" opacity="0.65"/>
+              <use href="#pine-sprig-left" transform="translate(232, 512) scale(1.32) rotate(-15)"/>
+              <use href="#pine-sprig-left" transform="translate(294, 522) scale(1.28) rotate(-25)"/>
+              <use href="#pine-sprig-front" transform="translate(362, 516) scale(1.35) rotate(2)"/>
+              <use href="#pine-sprig-front" transform="translate(425, 518) scale(1.3) rotate(-4)"/>
+              <use href="#pine-sprig-right" transform="translate(492, 516) scale(1.32) rotate(22)"/>
+              <use href="#pine-sprig-right" transform="translate(534, 504) scale(1.25) rotate(12)"/>
+              <!-- Warm lantern-lit accent on right outer bough -->
+              <path d="M532,494 C554,504 578,514 598,504 C575,498 552,492 532,494 Z" fill="url(#pine-warm-kissed)" opacity="0.72"/>
+              <path d="M152,504 C166,496 182,500 196,498 C210,496 222,503 230,510 C216,514 200,510 184,512 C168,513 158,510 152,504 Z" fill="url(#snow-cap)" opacity="0.88"/>
+              <path d="M326,522 C342,514 358,519 374,515 C390,512 404,519 416,525 C398,530 378,526 358,529 C342,530 330,527 326,522 Z" fill="url(#snow-cap)" opacity="0.82"/>
+              <path d="M508,508 C522,500 540,504 556,501 C570,499 580,506 588,512 C572,516 554,512 538,514 C522,515 512,512 508,508 Z" fill="url(#snow-cap)" opacity="0.88"/>
+            </g>
+
+            <!-- TIER 5 (y ~ 415-488, x ~ 175-565) -->
+            <g class="tree-tier tier-5">
+              <path d="M180,478 Q370,508 560,478 Q530,502 370,518 Q210,502 180,478 Z" fill="#020b05" opacity="0.62"/>
+              <use href="#pine-sprig-left" transform="translate(248, 444) scale(1.22) rotate(-14)"/>
+              <use href="#pine-sprig-front" transform="translate(314, 452) scale(1.24) rotate(8)"/>
+              <use href="#pine-sprig-front" transform="translate(376, 446) scale(1.26) rotate(-2)"/>
+              <use href="#pine-sprig-front" transform="translate(436, 450) scale(1.22) rotate(-9)"/>
+              <use href="#pine-sprig-right" transform="translate(495, 444) scale(1.22) rotate(16)"/>
+              <path d="M178,436 C192,428 210,432 224,430 C238,429 248,436 256,442 C240,446 222,442 206,444 C192,445 182,442 178,436 Z" fill="url(#snow-cap)" opacity="0.87"/>
+              <path d="M478,438 C492,431 510,435 524,432 C538,430 548,436 556,442 C542,446 524,442 508,444 C494,445 482,443 478,438 Z" fill="url(#snow-cap)" opacity="0.87"/>
+            </g>
+
+            <!-- TIER 4 (y ~ 348-420, x ~ 212-528) -->
+            <g class="tree-tier tier-4">
+              <path d="M210,410 Q370,438 530,410 Q502,434 370,446 Q238,434 210,410 Z" fill="#020b05" opacity="0.6"/>
+              <use href="#pine-sprig-left" transform="translate(268, 376) scale(1.12) rotate(-12)"/>
+              <use href="#pine-sprig-front" transform="translate(332, 384) scale(1.14) rotate(5)"/>
+              <use href="#pine-sprig-front" transform="translate(396, 382) scale(1.14) rotate(-6)"/>
+              <use href="#pine-sprig-right" transform="translate(468, 376) scale(1.12) rotate(13)"/>
+              <path d="M210,370 C222,362 238,366 252,364 C264,363 274,369 282,375 C266,379 250,375 236,377 C222,378 214,375 210,370 Z" fill="url(#snow-cap)" opacity="0.88"/>
+              <path d="M344,386 C356,379 370,382 384,380 C396,379 404,384 410,389 C396,393 380,390 366,392 C354,393 348,390 344,386 Z" fill="url(#snow-cap)" opacity="0.83"/>
+              <path d="M456,373 C468,366 484,369 498,367 C510,365 520,370 526,376 C512,380 496,377 482,378 C468,379 460,377 456,373 Z" fill="url(#snow-cap)" opacity="0.88"/>
+            </g>
+
+            <!-- TIER 3 (y ~ 282-352, x ~ 248-492) -->
+            <g class="tree-tier tier-3">
+              <path d="M244,344 Q370,368 496,344 Q472,364 370,374 Q268,364 244,344 Z" fill="#020b05" opacity="0.58"/>
+              <use href="#pine-sprig-left" transform="translate(292, 312) scale(0.98) rotate(-10)"/>
+              <use href="#pine-sprig-front" transform="translate(352, 318) scale(1.02) rotate(4)"/>
+              <use href="#pine-sprig-front" transform="translate(405, 316) scale(1.0) rotate(-6)"/>
+              <use href="#pine-sprig-right" transform="translate(446, 310) scale(0.98) rotate(12)"/>
+              <path d="M246,306 C256,299 270,302 282,301 C294,300 302,305 308,310 C294,313 280,311 268,312 C256,313 250,310 246,306 Z" fill="url(#snow-cap)" opacity="0.88"/>
+              <path d="M430,308 C440,301 454,304 466,302 C478,301 486,305 492,310 C478,314 464,311 452,312 C440,313 434,311 430,308 Z" fill="url(#snow-cap)" opacity="0.88"/>
+            </g>
+
+            <!-- TIER 2 (y ~ 216-286, x ~ 282-458) -->
+            <g class="tree-tier tier-2">
+              <use href="#pine-sprig-left" transform="translate(314, 248) scale(0.84) rotate(-8)"/>
+              <use href="#pine-sprig-front" transform="translate(370, 250) scale(0.9) rotate(0)"/>
+              <use href="#pine-sprig-right" transform="translate(425, 248) scale(0.84) rotate(8)"/>
+              <path d="M280,242 C290,236 302,238 314,238 C322,238 328,242 332,246 C320,249 306,247 294,248 C286,248 282,245 280,242 Z" fill="url(#snow-cap)" opacity="0.87"/>
+              <path d="M406,245 C416,239 428,241 440,240 C448,240 454,244 458,248 C446,251 432,249 420,250 C412,250 408,248 406,245 Z" fill="url(#snow-cap)" opacity="0.87"/>
+            </g>
+
+            <!-- TIER 1 (Crown Top Spire, y ~ 115-225) -->
+            <g class="tree-tier tier-1">
+              <use href="#pine-sprig-left" transform="translate(335, 186) scale(0.66) rotate(-4)"/>
+              <use href="#pine-sprig-right" transform="translate(404, 186) scale(0.66) rotate(4)"/>
+              <use href="#pine-sprig-front" transform="translate(370, 178) scale(0.75) rotate(0)"/>
+              <!-- Top Pine Leader Spire -->
+              <path d="M370,108 L358,136 L346,132 L354,154 L334,156 L348,176 L370,170 L392,176 L406,156 L386,154 L394,132 L382,136 Z" fill="url(#pine-mid)"/>
+              <path d="M370,108 L363,128 L354,126 L360,145 L346,148 L358,164 L370,160 L382,164 L394,148 L380,145 L386,126 L377,128 Z" fill="url(#pine-tip)"/>
+              <path d="M352,182 C360,177 368,179 376,178 C382,178 386,181 388,184 C378,187 364,187 352,182 Z" fill="url(#snow-cap)" opacity="0.85"/>
+            </g>
+
+            <!-- Draped Metallic Gold Garlands (Catenary Curves) -->
+            <g class="tree-garlands" fill="none" stroke-linecap="round">
+              <path d="M336,210 Q372,232 406,208" stroke="url(#gold-metal)" stroke-width="2.6" opacity="0.88"/>
+              <path d="M300,276 Q370,308 442,276" stroke="url(#gold-metal)" stroke-width="3" opacity="0.88"/>
+              <path d="M256,348 Q368,388 486,346" stroke="url(#gold-metal)" stroke-width="3.2" opacity="0.88"/>
+              <path d="M214,424 Q368,472 522,422" stroke="url(#gold-metal)" stroke-width="3.4" opacity="0.88"/>
+              <path d="M174,504 Q370,562 562,502" stroke="url(#gold-metal)" stroke-width="3.6" opacity="0.86"/>
+              <path d="M142,578 Q370,636 594,578" stroke="url(#gold-metal)" stroke-width="3.6" opacity="0.82"/>
+              <!-- Subtle Beaded Glints along Garland -->
+              <path d="M336,210 Q372,232 406,208 M256,348 Q368,388 486,346 M174,504 Q370,562 562,502"
+                    stroke="#fffbeb" stroke-width="2.2" stroke-dasharray="1 11" opacity="0.9"/>
+            </g>
+
+            <!-- Pinecones Nestled in Branches -->
+            <g class="tree-pinecones">
+              <use href="#pinecone" transform="translate(330, 294) rotate(-14)"/>
+              <use href="#pinecone" transform="translate(422, 362) rotate(12)"/>
+              <use href="#pinecone" transform="translate(274, 464) rotate(-18)"/>
+              <use href="#pinecone" transform="translate(486, 480) rotate(15)"/>
+              <use href="#pinecone" transform="translate(320, 566) rotate(-10)"/>
+            </g>
+
+            <!-- 3D Glass Ornaments with Gentle Sway -->
+            <g class="tree-ornaments">
+              <g transform="translate(370, 206) scale(0.75)"><use href="#ornament-ruby" class="ornament orn-1"/></g>
+              <g transform="translate(324, 266) scale(0.82)"><use href="#ornament-gold" class="ornament orn-2"/></g>
+              <g transform="translate(418, 272) scale(0.8)"><use href="#ornament-sapphire" class="ornament orn-3"/></g>
+
+              <g transform="translate(292, 336) scale(0.9)"><use href="#ornament-pearl" class="ornament orn-4"/></g>
+              <g transform="translate(378, 344) scale(0.95)"><use href="#ornament-ruby" class="ornament orn-5"/></g>
+              <g transform="translate(454, 336) scale(0.88)"><use href="#ornament-gold" class="ornament orn-6"/></g>
+
+              <g transform="translate(242, 412) scale(0.96)"><use href="#ornament-emerald" class="ornament orn-1"/></g>
+              <g transform="translate(328, 418) scale(1.0)"><use href="#ornament-gold" class="ornament orn-3"/></g>
+              <g transform="translate(414, 410) scale(0.96)"><use href="#ornament-sapphire" class="ornament orn-5"/></g>
+              <g transform="translate(500, 414) scale(0.95)"><use href="#ornament-ruby" class="ornament orn-2"/></g>
+
+              <g transform="translate(206, 492) scale(1.05)"><use href="#ornament-ruby" class="ornament orn-6"/></g>
+              <g transform="translate(292, 498) scale(1.02)"><use href="#ornament-pearl" class="ornament orn-2"/></g>
+              <g transform="translate(374, 490) scale(1.08)"><use href="#ornament-gold" class="ornament orn-4"/></g>
+              <g transform="translate(460, 496) scale(1.02)"><use href="#ornament-emerald" class="ornament orn-1"/></g>
+              <g transform="translate(536, 488) scale(1.02)"><use href="#ornament-sapphire" class="ornament orn-3"/></g>
+
+              <g transform="translate(174, 574) scale(1.08)"><use href="#ornament-gold" class="ornament orn-5"/></g>
+              <g transform="translate(256, 568) scale(1.05)"><use href="#ornament-sapphire" class="ornament orn-1"/></g>
+              <g transform="translate(352, 574) scale(1.12)"><use href="#ornament-ruby" class="ornament orn-3"/></g>
+              <g transform="translate(442, 568) scale(1.05)"><use href="#ornament-pearl" class="ornament orn-6"/></g>
+              <g transform="translate(558, 568) scale(1.06)"><use href="#ornament-ruby" class="ornament orn-4"/></g>
+            </g>
+
+            <!-- Glowing Warm Fairy Lights (Staggered Branch Ignition!) -->
+            <g class="tree-fairy-lights">
+              <!-- Bottom Tier Lights (ignite first) -->
+              <use href="#bulb-warm" class="fairy-light fl-t1 d1" transform="translate(152, 594)"/>
+              <use href="#bulb-ruby" class="fairy-light fl-t1 d2" transform="translate(216, 558)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t1 d3" transform="translate(288, 598)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t1 d1" transform="translate(396, 594)"/>
+              <use href="#bulb-ruby" class="fairy-light fl-t1 d2" transform="translate(486, 556)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t1 d3" transform="translate(524, 596)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t1 d1" transform="translate(592, 588)"/>
+
+              <!-- Mid-Lower Tier Lights -->
+              <use href="#bulb-warm" class="fairy-light fl-t2 d2" transform="translate(182, 514)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t2 d1" transform="translate(248, 526)"/>
+              <use href="#bulb-ruby" class="fairy-light fl-t2 d3" transform="translate(332, 528)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t2 d2" transform="translate(422, 530)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t2 d1" transform="translate(508, 522)"/>
+              <use href="#bulb-ruby" class="fairy-light fl-t2 d3" transform="translate(566, 506)"/>
+
+              <!-- Middle Tier Lights -->
+              <use href="#bulb-ruby" class="fairy-light fl-t3 d1" transform="translate(212, 444)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t3 d2" transform="translate(284, 458)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t3 d3" transform="translate(364, 454)"/>
+              <use href="#bulb-ruby" class="fairy-light fl-t3 d1" transform="translate(446, 454)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t3 d2" transform="translate(520, 444)"/>
+
+              <!-- Upper-Mid Tier Lights -->
+              <use href="#bulb-warm" class="fairy-light fl-t4 d3" transform="translate(238, 376)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t4 d1" transform="translate(314, 386)"/>
+              <use href="#bulb-ruby" class="fairy-light fl-t4 d2" transform="translate(388, 384)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t4 d3" transform="translate(476, 374)"/>
+
+              <!-- Upper Tiers -->
+              <use href="#bulb-warm" class="fairy-light fl-t5 d1" transform="translate(274, 312)"/>
+              <use href="#bulb-ruby" class="fairy-light fl-t5 d2" transform="translate(346, 318)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t5 d3" transform="translate(418, 316)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t5 d1" transform="translate(462, 306)"/>
+
+              <use href="#bulb-warm" class="fairy-light fl-t6 d2" transform="translate(308, 246)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t6 d3" transform="translate(370, 238)"/>
+              <use href="#bulb-ruby" class="fairy-light fl-t6 d1" transform="translate(428, 246)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t6 d2" transform="translate(348, 178)"/>
+              <use href="#bulb-warm" class="fairy-light fl-t6 d3" transform="translate(392, 178)"/>
+            </g>
+
+            <!-- 3D Faceted Bethlehem Star Topper -->
+            <g class="tree-star-group" transform="translate(370, 86)">
+              <circle cx="0" cy="0" r="62" fill="url(#star-aura)" class="star-aura-disc"/>
+              <!-- Starlight Flare Rays -->
+              <g class="star-rays" opacity="0.72">
+                <path d="M0,-54 L3,-5 L54,0 L3,5 L0,54 L-3,5 L-54,0 L-3,-5 Z" fill="#fffbeb" opacity="0.55"/>
+                <path d="M-32,-32 L-2,-2 L32,32 L2,2 Z M32,-32 L2,-2 L-32,32 L-2,2 Z" stroke="#fef08a" stroke-width="1.8" opacity="0.45"/>
+              </g>
+              <!-- Faceted 3D Gold Star -->
+              <g filter="url(#soft-glow)">
+                <!-- Top Point -->
+                <polygon points="0,-34 0,0 -8,-10" fill="url(#star-light-facet)"/>
+                <polygon points="0,-34 8,-10 0,0" fill="url(#star-dark-facet)"/>
+                <!-- Upper Right Point -->
+                <polygon points="32,-10 0,0 8,-10" fill="url(#star-light-facet)"/>
+                <polygon points="32,-10 13,6 0,0" fill="url(#star-dark-facet)"/>
+                <!-- Lower Right Point -->
+                <polygon points="20,28 0,0 13,6" fill="url(#star-light-facet)"/>
+                <polygon points="20,28 0,13 0,0" fill="url(#star-dark-facet)"/>
+                <!-- Lower Left Point -->
+                <polygon points="-20,28 0,0 0,13" fill="url(#star-dark-facet)"/>
+                <polygon points="-20,28 -13,6 0,0" fill="url(#star-light-facet)"/>
+                <!-- Upper Left Point -->
+                <polygon points="-32,-10 0,0 -13,6" fill="url(#star-dark-facet)"/>
+                <polygon points="-32,-10 -8,-10 0,0" fill="url(#star-light-facet)"/>
+                <circle cx="0" cy="0" r="3" fill="#ffffff" opacity="0.85"/>
+              </g>
+            </g>
+
+            <!-- Wrapped Presents Clustered Under Tree -->
+            <g class="under-tree-presents">
+              <!-- Present 1: Royal Blue & Silver Ribbon (left) -->
+              <g transform="translate(198, 622)">
+                <rect x="0" y="14" width="66" height="48" rx="4" fill="#1e3a8a"/>
+                <rect x="0" y="14" width="32" height="48" rx="4" fill="#2563eb" opacity="0.65"/>
+                <rect x="-3" y="8" width="72" height="12" rx="3" fill="#3b82f6"/>
+                <rect x="27" y="8" width="12" height="54" fill="url(#bauble-pearl)"/>
+                <rect x="0" y="34" width="66" height="9" fill="url(#bauble-pearl)" opacity="0.9"/>
+                <path d="M33,8 C22,-4 10,2 25,8 M33,8 C44,-4 56,2 41,8" fill="none" stroke="#f8fafc" stroke-width="3.5" stroke-linecap="round"/>
+              </g>
+
+              <!-- Present 2: Emerald Velvet & Gold Box (center-left) -->
+              <g transform="translate(274, 636)">
+                <rect x="0" y="12" width="58" height="42" rx="4" fill="#065f46"/>
+                <rect x="0" y="12" width="28" height="42" rx="4" fill="#059669" opacity="0.7"/>
+                <rect x="-2" y="6" width="62" height="11" rx="3" fill="#10b981"/>
+                <rect x="24" y="6" width="10" height="48" fill="url(#gold-metal)"/>
+                <path d="M29,6 C18,-5 9,1 23,6 M29,6 C40,-5 49,1 35,6" fill="none" stroke="url(#gold-metal)" stroke-width="3.2" stroke-linecap="round"/>
+              </g>
+
+              <!-- Present 3: Special Glowing Gift Box (clickable via HTML hotspot) -->
+              <g class="svg-card-hotspot" transform="translate(428, 630)">
+                <ellipse cx="38" cy="48" rx="44" ry="12" fill="url(#bulb-warm-glow)" opacity="0.72"/>
+                <rect x="0" y="10" width="76" height="48" rx="4" fill="#991b1b"/>
+                <rect x="0" y="10" width="42" height="48" rx="4" fill="#dc2626" opacity="0.75"/>
+                <rect x="-3" y="4" width="82" height="12" rx="3" fill="#ef4444"/>
+                <rect x="33" y="4" width="11" height="54" fill="url(#gold-metal)"/>
+                <rect x="0" y="29" width="76" height="9" fill="url(#gold-metal)"/>
+                <path d="M38,4 C25,-9 12,-1 30,4 M38,4 C51,-9 64,-1 46,4" fill="none" stroke="url(#gold-metal)" stroke-width="3.6" stroke-linecap="round"/>
+              </g>
+
+              <!-- Present 4: Champagne Gold Tall Box (center-right) -->
+              <g transform="translate(510, 622)">
+                <rect x="0" y="10" width="52" height="50" rx="4" fill="#b45309"/>
+                <rect x="0" y="10" width="26" height="50" rx="4" fill="#d97706" opacity="0.8"/>
+                <rect x="-2" y="5" width="56" height="10" rx="3" fill="#f59e0b"/>
+                <rect x="21" y="5" width="10" height="55" fill="#991b1b"/>
+                <path d="M26,5 C16,-5 8,0 21,5 M26,5 C36,-5 44,0 31,5" fill="none" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round"/>
+              </g>
+            </g>
+          </g>
+
+          <!-- ========================================================= -->
+          <!-- REALISTIC SANTA CLAUS (Warm, Expressive, Plush Velvet)    -->
+          <!-- ========================================================= -->
+          <g class="santa-claus-group" transform="translate(50, 0)">
+            <!-- Overflowing Toy Sack Behind Santa's Right Hip -->
+            <g class="santa-toy-sack">
+              <!-- Peeking Gifts & Candy Cane -->
+              <g transform="translate(806, 444) rotate(-14)">
+                <rect x="0" y="0" width="32" height="32" rx="3" fill="#059669"/>
+                <rect x="13" y="0" width="6" height="32" fill="url(#gold-metal)"/>
+              </g>
+              <g transform="translate(838, 438) rotate(12)">
+                <rect x="0" y="0" width="28" height="36" rx="3" fill="#2563eb"/>
+                <rect x="11" y="0" width="6" height="36" fill="#f8fafc"/>
+              </g>
+              <!-- Candy Cane -->
+              <path d="M858,478 L866,442 C868,430 886,432 884,445" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round"/>
+              <path d="M858,478 L866,442 C868,430 886,432 884,445" fill="none" stroke="#dc2626" stroke-width="7.5" stroke-dasharray="6 7" stroke-linecap="round"/>
+              <!-- Sack Body -->
+              <path d="M804,484 C790,520 778,578 784,634 C788,668 832,684 872,676 C908,668 916,620 906,568 C896,522 874,492 854,482 Z" fill="url(#sack-grad)"/>
+              <!-- Sack Cloth Folds -->
+              <path d="M812,502 Q832,568 824,648 M846,496 Q868,566 868,650" stroke="#3b1406" stroke-width="2.5" fill="none" opacity="0.52"/>
+              <path d="M800,486 Q828,494 856,482" stroke="url(#gold-metal)" stroke-width="6" stroke-linecap="round" fill="none"/>
+              <path d="M830,488 Q818,512 812,522 M832,488 Q842,510 848,518" stroke="url(#gold-metal)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+            </g>
+
+            <!-- Santa's Trousers & Polished Black Leather Boots -->
+            <g class="santa-boots">
+              <!-- Pants Legs -->
+              <path d="M666,596 L712,596 L708,632 L668,632 Z" fill="url(#santa-velvet-dark)"/>
+              <path d="M734,596 L782,596 L780,632 L736,632 Z" fill="url(#santa-velvet-dark)"/>
+
+              <!-- Left Boot -->
+              <path d="M666,628 L708,628 L708,672 C708,684 696,688 676,688 C652,688 640,683 640,672 C640,660 656,654 666,646 Z" fill="url(#santa-leather)"/>
+              <!-- Boot Sole & Toe Shine -->
+              <path d="M639,676 C639,686 654,691 678,691 C698,691 709,686 709,678 L708,674 C692,682 652,682 639,676 Z" fill="#020617"/>
+              <ellipse cx="660" cy="667" rx="11" ry="4.5" transform="rotate(-16 660 667)" fill="#94a3b8" opacity="0.34"/>
+              <!-- Left Boot Fur Cuff -->
+              <path d="M662,622 C668,616 680,618 688,617 C698,616 710,618 712,625 C714,634 702,638 688,638 C672,638 658,633 662,622 Z" fill="url(#santa-fur)"/>
+
+              <!-- Right Boot -->
+              <path d="M736,628 L780,628 L782,646 C792,654 808,660 808,672 C808,683 796,688 772,688 C752,688 738,684 738,672 Z" fill="url(#santa-leather)"/>
+              <path d="M737,678 C737,686 750,691 772,691 C794,691 809,686 809,676 C796,682 756,682 737,678 Z" fill="#020617"/>
+              <ellipse cx="786" cy="667" rx="11" ry="4.5" transform="rotate(16 786 667)" fill="#64748b" opacity="0.28"/>
+              <!-- Right Boot Fur Cuff -->
+              <path d="M733,624 C736,616 748,618 758,617 C768,616 780,618 784,625 C786,633 772,638 758,638 C742,638 730,634 733,624 Z" fill="url(#santa-fur)"/>
+            </g>
+
+            <!-- Upper Body & Coat Breathing Container -->
+            <g class="santa-upper-body">
+              <!-- Santa's Friendly Waving Right Arm (viewer's right) -->
+              <g class="santa-waving-arm">
+                <!-- Crimson Velvet Sleeve (deeply anchored behind shoulder) -->
+                <path d="M764,382 C798,382 828,386 842,374 C850,364 854,350 854,336 L826,336 C824,352 816,364 800,372 C788,378 776,380 764,382 Z" fill="url(#santa-velvet-dark)"/>
+                <!-- Soft Sleeve Drape Highlight (only along outer forearm) -->
+                <path d="M816,376 Q832,368 842,354" stroke="#c81d25" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.45"/>
+                <!-- Fluffy Shearling Cuff -->
+                <path d="M816,338 C814,328 826,326 838,326 C850,326 862,328 860,338 C858,348 846,349 838,349 C826,349 818,346 816,338 Z" fill="url(#santa-fur)"/>
+                <!-- Realistic Gloved Waving Hand (Thumb + Curved Palm/Fingers) -->
+                <path d="M824,327 C820,316 822,306 830,304 C834,303 837,308 838,313 C839,302 842,294 848,294 C855,294 858,303 856,314 C858,308 863,306 866,310 C869,315 864,324 856,328 Z" fill="#991b1b"/>
+                <path d="M827,327 C825,318 826,309 832,308 C836,308 837,314 838,318 C841,306 845,298 850,298 C854,299 855,308 853,318 L850,328 Z" fill="#dc2626" opacity="0.65"/>
+              </g>
+
+              <!-- Santa's Plush Velvet Coat Torso + Seamless Left Lantern Sleeve -->
+              <path d="M674,380
+                       C634,382 606,404 592,434
+                       L612,442
+                       C621,426 629,416 638,409
+                       C634,430 634,454 634,474
+                       C634,518 624,578 620,612
+                       C668,622 778,622 826,612
+                       C820,574 810,518 808,474
+                       C806,432 796,398 776,386 Z"
+                    fill="url(#santa-velvet)"/>
+
+              <!-- Subtle Underarm Fold Shadow (no seam, soft cloth crease) -->
+              <path d="M636,411 Q648,406 660,414" stroke="#690a10" stroke-width="2.6" stroke-linecap="round" fill="none" opacity="0.45"/>
+              <!-- Realistic Velvet Drape Shadows & Lantern Rim Highlight -->
+              <path d="M648,432 C640,474 636,528 634,598" stroke="#ff6b6b" stroke-width="4.5" stroke-linecap="round" fill="none" opacity="0.28"/>
+              <path d="M674,522 Q664,568 662,608 M768,522 Q776,568 784,608" stroke="#3c0408" stroke-width="3.5" fill="none" opacity="0.45"/>
+
+              <!-- Vertical Plush Shearling Center Placket & Bottom Coat Trim -->
+              <path d="M710,432 L734,432 L736,614 L708,614 Z" fill="url(#santa-fur)"/>
+              <!-- Gold Coat Buttons -->
+              <circle cx="722" cy="472" r="4.5" fill="url(#gold-metal)"/>
+              <circle cx="722" cy="542" r="4.8" fill="url(#gold-metal)"/>
+              <circle cx="722" cy="576" r="4.8" fill="url(#gold-metal)"/>
+
+              <!-- Fluffy Scalloped Bottom Shearling Fur Hem -->
+              <path d="M616,608
+                       C624,596 646,596 658,602
+                       C672,595 696,596 710,602
+                       C724,596 748,596 762,602
+                       C776,596 800,596 818,603
+                       C830,608 830,624 812,626
+                       C772,630 672,630 630,626
+                       C612,624 610,614 616,608 Z"
+                    fill="url(#santa-fur)"/>
+
+              <!-- Curved 3D Leather Belt & Beveled Gold Buckle -->
+              <path d="M634,484 Q722,508 810,484 L812,512 Q722,536 632,512 Z" fill="url(#santa-leather)"/>
+              <path d="M635,487 Q722,510 809,487" stroke="#94a3b8" stroke-width="1.3" fill="none" opacity="0.45"/>
+              <!-- Belt Buckle -->
+              <g transform="translate(722, 509)">
+                <rect x="-25" y="-19" width="50" height="38" rx="7" fill="url(#gold-metal)"/>
+                <rect x="-15" y="-11" width="30" height="22" rx="3" fill="#0f172a"/>
+                <rect x="-12" y="-8" width="24" height="16" rx="2" fill="url(#santa-velvet-dark)"/>
+                <rect x="-25" y="-2" width="16" height="4" rx="2" fill="url(#gold-metal)"/>
+              </g>
+
+              <!-- Santa's Left Cuff, Gloved Hand & Glowing Brass Lantern -->
+              <g class="santa-lantern-arm">
+                <!-- Fur Cuff -->
+                <path d="M585,436 C588,426 600,425 608,428 C618,432 622,442 616,449 C610,455 596,452 588,448 C584,445 583,440 585,436 Z" fill="url(#santa-fur)"/>
+                <!-- Gloved Hand Gripping Lantern Handle -->
+                <path d="M586,442 C578,448 580,460 590,462 C600,464 608,456 604,446 Z" fill="#991b1b"/>
+                <path d="M584,446 C582,452 588,458 596,457" stroke="#f87171" stroke-width="1.6" stroke-linecap="round" fill="none" opacity="0.45"/>
+
+                <!-- Swinging Antique Brass Christmas Lantern -->
+                <g transform="translate(593, 456)">
+                  <g class="lantern-pivot">
+                    <!-- Large Soft Lantern Glow Halo -->
+                    <circle cx="0" cy="44" r="108" fill="url(#lantern-pool)" class="lantern-ambient-halo"/>
+                    <!-- Brass Bail Ring -->
+                    <circle cx="0" cy="4" r="6" fill="none" stroke="url(#gold-metal)" stroke-width="2.4"/>
+                    <!-- Lantern Roof Cap -->
+                    <path d="M-16,18 L0,8 L16,18 Z" fill="url(#gold-metal)"/>
+                    <rect x="-18" y="18" width="36" height="4.5" rx="1.5" fill="#92400e"/>
+                    <!-- Glowing Glass Chamber -->
+                    <polygon points="-14,22.5 14,22.5 11,58 -11,58" fill="#fef3c7" opacity="0.92"/>
+                    <!-- Inner Candle & Flame -->
+                    <rect x="-3" y="45" width="6" height="13" rx="1" fill="#fffbeb"/>
+                    <path d="M0,31 C4.5,37 4.5,43 0,46 C-4.5,43 -4.5,37 0,31 Z" fill="#fff7ed" class="lantern-flame" filter="url(#soft-glow)"/>
+                    <path d="M0,35 C2.5,39 2.5,43 0,45 C-2.5,43 -2.5,39 0,35 Z" fill="#f59e0b" class="lantern-flame"/>
+                    <!-- Brass Mullion Frame Bars -->
+                    <line x1="-14" y1="22.5" x2="-11" y2="58" stroke="#78350f" stroke-width="2.2"/>
+                    <line x1="0" y1="22.5" x2="0" y2="58" stroke="#78350f" stroke-width="1.6" opacity="0.7"/>
+                    <line x1="14" y1="22.5" x2="11" y2="58" stroke="#78350f" stroke-width="2.2"/>
+                    <!-- Lantern Base -->
+                    <rect x="-14" y="58" width="28" height="5" rx="1.5" fill="url(#gold-metal)"/>
+                    <path d="M-17,63 L17,63 L13,68 L-13,68 Z" fill="#78350f"/>
+                  </g>
+                </g>
+              </g>
+
+              <!-- Santa's Plush Collar & Deep Layered Flowing Beard -->
+              <g class="santa-head-and-beard">
+                <!-- Fluffy Collar Backing -->
+                <path d="M672,384 C684,368 758,368 772,384 C766,404 678,404 672,384 Z" fill="url(#santa-fur)"/>
+
+                <!-- Beard Shadow Layer (Depth Behind Locks) -->
+                <path d="M684,344
+                         C676,372 678,412 694,438
+                         C706,456 738,456 750,438
+                         C766,412 768,372 760,344 Z"
+                      fill="url(#santa-beard-shadow)"/>
+
+                <!-- Santa's Warm Sculpted Face -->
+                <g class="santa-face">
+                  <!-- Warm Ears -->
+                  <ellipse cx="689" cy="336" rx="6" ry="10" fill="#e59e7c"/>
+                  <ellipse cx="755" cy="336" rx="6" ry="10" fill="#d48966"/>
+
+                  <!-- Main Head / Cheeks / Forehead -->
+                  <path d="M691,316
+                           C691,296 753,296 753,316
+                           C755,340 747,366 722,368
+                           C697,366 689,340 691,316 Z"
+                        fill="url(#santa-skin)"/>
+
+                  <!-- Forehead Warmth & Subtle Cheerful Brow Lines -->
+                  <path d="M708,308 Q722,305 736,308" stroke="#c7795b" stroke-width="1" fill="none" opacity="0.4"/>
+
+                  <!-- Rosy Subsurface Blush on Cheeks -->
+                  <ellipse cx="702" cy="343" rx="11" ry="7.5" fill="url(#santa-blush)"/>
+                  <ellipse cx="742" cy="343" rx="11" ry="7.5" fill="url(#santa-blush)"/>
+
+                  <!-- Expressive Twinkling Eyes -->
+                  <g class="santa-eyes">
+                    <!-- Upper Socket Shadow -->
+                    <path d="M700,326 Q708,321 716,326" stroke="#b0654a" stroke-width="1.6" fill="none" opacity="0.55"/>
+                    <path d="M728,326 Q736,321 744,326" stroke="#b0654a" stroke-width="1.6" fill="none" opacity="0.55"/>
+
+                    <!-- Left Eye -->
+                    <ellipse cx="708" cy="329" rx="6.2" ry="4.4" fill="#f8fafc"/>
+                    <circle cx="708.5" cy="329" r="3.4" fill="url(#santa-iris)"/>
+                    <circle cx="708.5" cy="329" r="1.6" fill="#020617"/>
+                    <circle cx="707.2" cy="327.6" r="1.1" fill="#ffffff"/>
+                    <circle cx="710" cy="330.2" r="0.55" fill="#ffffff" opacity="0.85"/>
+
+                    <!-- Right Eye -->
+                    <ellipse cx="736" cy="329" rx="6.2" ry="4.4" fill="#f8fafc"/>
+                    <circle cx="735.5" cy="329" r="3.4" fill="url(#santa-iris)"/>
+                    <circle cx="735.5" cy="329" r="1.6" fill="#020617"/>
+                    <circle cx="734.2" cy="327.6" r="1.1" fill="#ffffff"/>
+                    <circle cx="737" cy="330.2" r="0.55" fill="#ffffff" opacity="0.85"/>
+
+                    <!-- Joyful Crow's-Feet Crinkles -->
+                    <path d="M699,330 L694,328 M699,332 L695,334" stroke="#b0654a" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+                    <path d="M745,330 L750,328 M745,332 L749,334" stroke="#b0654a" stroke-width="1" stroke-linecap="round" opacity="0.55"/>
+
+                    <!-- Animated Natural Blinking Eyelids -->
+                    <ellipse cx="708" cy="329" rx="6.6" ry="4.8" fill="#e6a684" class="santa-eyelid"/>
+                    <ellipse cx="736" cy="329" rx="6.6" ry="4.8" fill="#e6a684" class="santa-eyelid"/>
+                  </g>
+
+                  <!-- Bushy Silver-White Eyebrows -->
+                  <path d="M696,321 C702,315 712,315 718,320 C713,322 702,322 696,321 Z" fill="#ffffff"/>
+                  <path d="M726,320 C732,315 742,315 748,321 C742,322 731,322 726,320 Z" fill="#ffffff"/>
+                </g>
+
+                <!-- Sculpted Multi-Lock Flowing Beard -->
+                <g class="santa-beard-locks">
+                  <!-- Outer Sideburns / Temple Curls -->
+                  <path d="M688,334 C682,352 680,382 692,406 C698,390 700,368 696,342 Z" fill="url(#santa-beard-light)"/>
+                  <path d="M756,334 C762,352 764,382 752,406 C746,390 744,368 748,342 Z" fill="url(#santa-beard-light)"/>
+                  <!-- Mid Flowing Beard Locks -->
+                  <path d="M694,352 C688,384 694,424 710,446 C716,428 716,392 712,358 Z" fill="url(#santa-beard-light)"/>
+                  <path d="M750,352 C756,384 750,424 734,446 C728,428 728,392 732,358 Z" fill="url(#santa-beard-light)"/>
+                  <!-- Lush Center Full Lock (notched at top for warm smile) -->
+                  <path d="M708,359 C706,396 710,438 722,456 C734,438 738,396 736,359 Q722,374 708,359 Z" fill="#ffffff"/>
+                  <!-- Soft Whisker Strand Accents -->
+                  <path d="M698,378 Q699,408 708,432 M722,374 Q722,412 722,448 M746,378 Q745,408 736,432"
+                        stroke="#cbd5e1" stroke-width="1.3" stroke-linecap="round" fill="none" opacity="0.72"/>
+                </g>
+
+                <!-- Warm Jolly Smile Peeking Between Mustache & Beard -->
+                <g class="santa-smile">
+                  <path d="M713,354 Q722,366 731,354 Q722,360 713,354 Z" fill="#9f2e30"/>
+                  <path d="M715,355 Q722,361 729,355" stroke="#f8fafc" stroke-width="1.4" stroke-linecap="round" fill="none" opacity="0.88"/>
+                </g>
+
+                <!-- Lush Swooping Mustache & Realistic Nose -->
+                <g class="santa-mustache-nose">
+                  <path d="M722,347 C712,343 696,348 690,358 C698,362 714,359 722,352 Z" fill="#ffffff"/>
+                  <path d="M722,347 C732,343 748,348 754,358 C746,362 730,359 722,352 Z" fill="#f1f5f9"/>
+                  <path d="M693,358 Q708,361 721,353 M751,358 Q736,361 723,353" stroke="#cbd5e1" stroke-width="1.2" fill="none"/>
+
+                  <!-- Rounded Warm Santa Nose -->
+                  <ellipse cx="722" cy="340" rx="8.8" ry="6.8" fill="url(#santa-nose)"/>
+                  <ellipse cx="719.5" cy="337.8" rx="3" ry="1.8" transform="rotate(-15 719.5 337.8)" fill="#fff7ed" opacity="0.65"/>
+                </g>
+
+                <!-- Plush Velvet Santa Hat with Natural Slouch & Pom-Pom -->
+                <g class="santa-hat">
+                  <!-- Slouching Velvet Crown -->
+                  <path d="M686,304
+                           C688,274 708,248 734,250
+                           C758,252 778,274 785,302
+                           L772,312
+                           C764,296 756,288 748,290
+                           C740,292 732,296 686,304 Z"
+                        fill="url(#santa-velvet)"/>
+                  <!-- Hat Cloth Fold Shadows -->
+                  <path d="M726,256 Q744,274 756,296" stroke="#59070c" stroke-width="2.6" fill="none" opacity="0.5"/>
+                  <path d="M704,264 Q720,256 738,260" stroke="#f87171" stroke-width="2" fill="none" opacity="0.32"/>
+
+                  <!-- Bouncy White Fur Pom-Pom -->
+                  <g class="hat-pom">
+                    <circle cx="786" cy="312" r="13.5" fill="url(#santa-fur)"/>
+                    <circle cx="782" cy="308" r="5" fill="#ffffff" opacity="0.8"/>
+                  </g>
+
+                  <!-- Thick Fluffy Shearling Hat Brim -->
+                  <path d="M682,306
+                           C682,294 698,292 712,293
+                           C726,291 744,292 758,296
+                           C766,300 764,316 752,316
+                           C734,314 706,314 690,316
+                           C682,316 680,311 682,306 Z"
+                        fill="url(#santa-fur)"/>
+                  <!-- Holly Leaves & Berries Accent on Hat Cuff -->
+                  <g transform="translate(748, 300) rotate(12)">
+                    <path d="M0,0 C-6,-8 -14,-7 -16,-1 C-10,1 -5,2 0,0 Z" fill="#15803d"/>
+                    <path d="M0,0 C6,-8 14,-5 15,2 C9,2 4,2 0,0 Z" fill="#166534"/>
+                    <circle cx="-2" cy="1" r="2.6" fill="#dc2626"/>
+                    <circle cx="2.5" cy="1.8" r="2.4" fill="#b91c1c"/>
+                    <circle cx="0" cy="-2" r="2.3" fill="#ef4444"/>
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </svg>
+
+        <!-- Pure HTML Clickable Hotspot Over the Glowing Red Present -->
+        <label for="card-open" class="tree-gift-hotspot" title="Tap this present to read your Christmas Letter!">
+          <span class="hotspot-badge">Open 💌</span>
+        </label>
+      </div>
+
+      <!-- Frosted Glass Interactive Control Dock (100% Pure CSS) -->
+      <nav class="control-dock" aria-label="Interactive Scene Controls">
+        <label for="lights-off" class="dock-btn btn-lights">
+          <span class="lbl-when-on">💡 Dim Tree Lights</span>
+          <span class="lbl-when-off">✨ Light Up Tree</span>
+        </label>
+
+        <label for="magic-snow" class="dock-btn btn-magic">
+          <span class="lbl-when-off">🌌 Aurora &amp; Stardust</span>
+          <span class="lbl-when-on">❄️ Calm Winter Night</span>
+        </label>
+
+        <label for="card-open" class="dock-btn btn-card-primary">
+          💌 Read Gift Letter
+        </label>
+
+        <label for="unwrap" class="dock-btn btn-rewrap" title="Replay the unwrapping surprise">
+          🎁 Re-wrap
+        </label>
+      </nav>
+    </section>
+
+    <!-- ACT 3: Wax-Sealed Personal Gift Letter Overlay (Pure CSS Modal) -->
+    <aside class="letter-overlay" role="dialog" aria-modal="true" aria-labelledby="letter-heading">
+      <label for="card-open" class="letter-backdrop" aria-label="Close Gift Letter"></label>
+
+      <article class="letter-parchment">
+        <div class="parchment-border"></div>
+        <label for="card-open" class="letter-close" title="Close letter">✕</label>
+
+        <div class="letter-seal" aria-hidden="true">
+          <span class="seal-wax">✦</span>
+        </div>
+
+        <p class="letter-date">Christmas Eve • North Pole Express</p>
+        <!-- =============================================================== -->
+        <!-- CUSTOMIZE THIS SECTION WITH YOUR FRIEND'S NAME & MESSAGE!       -->
+        <!-- =============================================================== -->
+        <h3 id="letter-heading" class="letter-greeting">Dear Friend,</h3>
+
+        <div class="letter-body">
+          <p>
+            I wanted to give you something a little different this Christmas — a quiet snowy
+            clearing made just for you, glowing under the winter stars.
+          </p>
+          <p>
+            Thank you for every laugh, every conversation, and every moment that made this year
+            brighter. May your holidays be wrapped in warmth, peace, and endless magic.
+          </p>
+          <p class="letter-wish">
+            ✨ Merry Christmas &amp; a radiant New Year ahead! ✨
+          </p>
+        </div>
+
+        <footer class="letter-signature">
+          <span>With warmth &amp; friendship,</span>
+          <strong>Your Friend</strong>
+        </footer>
+      </article>
+    </aside>
+  </main>
+</body>
+</html>
